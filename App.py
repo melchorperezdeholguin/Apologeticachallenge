@@ -1,4 +1,4 @@
-"""
+
 PURGATORIO — Para Apologetas
 Versión Streamlit (didáctica y profesional)
 
