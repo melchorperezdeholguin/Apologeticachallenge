@@ -8,6 +8,7 @@ Cómo ejecutar:
 Requisitos:
     pip install streamlit
 """
+
 import random
 from dataclasses import dataclass, field
 from typing import List, Optional, Tuple
